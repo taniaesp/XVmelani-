@@ -1,0 +1,201 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff9fb;
+    color:#f7bbee;
+}
+
+#cover{
+    height:100vh;
+    background:url("img/girasol.jpg") center/cover;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.cover-content{
+    position:relative;
+    z-index:10;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.cover-content h2{
+    font-family:'Great Vibes',cursive;
+    font-size:4rem;
+}
+
+.cover-content h1{
+    font-size:4rem;
+    margin:15px 0;
+}
+
+.cover-content p{
+    font-size:1.3rem;
+}
+
+#openInvitation{
+    margin-top:30px;
+    border:none;
+    padding:15px 35px;
+    background:#d4af37;
+    color:white;
+    border-radius:40px;
+    cursor:pointer;
+    font-size:1rem;
+}
+
+#invitation{
+    display:none;
+}
+
+.hero{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.hero h2{
+    color:#d4af37;
+    font-family:'Great Vibes',cursive;
+    font-size:3rem;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.countdown-section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.countdown div{
+    background:white;
+    width:120px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.countdown span{
+    font-size:2rem;
+    color:#d4af37;
+    font-weight:bold;
+}
+
+.card{
+    margin:40px auto;
+    width:90%;
+    max-width:800px;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.card h2{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.btn,
+.btn-large{
+    display:inline-block;
+    text-decoration:none;
+    background:#d4af37;
+    color:white;
+    padding:14px 30px;
+    border-radius:30px;
+    margin-top:20px;
+}
+
+.gallery{
+    padding:80px 20px;
+}
+
+.gallery h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#d4af37;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.03);
+}
+
+.rsvp{
+    text-align:center;
+    padding:80px 20px;
+}
+
+#musicBtn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    background:#d4af37;
+    color:white;
+    font-size:24px;
+    cursor:pointer;
+    z-index:999;
+}
+
+@media(max-width:768px){
+
+    .cover-content h1{
+        font-size:2.8rem;
+    }
+
+    .cover-content h2{
+        font-size:3rem;
+    }
+
+    .countdown div{
+        width:90px;
+    }
+}
